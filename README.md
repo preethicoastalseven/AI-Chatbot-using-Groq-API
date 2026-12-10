@@ -19,12 +19,23 @@ A simple interactive AI chatbot developed using Python and the Groq API. This ch
 - GPT-OSS-120B
 - python-dotenv
 
+sample.py – Single-Line Answer Chatbot
+A simple AI chatbot built using Python and Groq API that generates concise, single-line answers to user queries.
+
+sample2.py – Multi-Turn Chatbot
+A conversational AI chatbot built using Python and Groq API that supports multi-turn conversations by maintaining chat history and contextual responses.
+
+sample3.py – Step-by-Step Math Assistant
+An AI-powered Math Assistant built using Python and Groq API that solves mathematical problems step by step with brief explanations and final answers.
+
 ## Project Structure
 
 ```text
 python-groq-ai-chatbot/
 │
+|__ sample3.py
 ├── sample2.py
+|__ sample.py
 ├── .env
 ├── .gitignore
 └── README.md
